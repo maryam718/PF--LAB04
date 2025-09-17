@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main() {
+    int choice;
+    float total = 0;
+
+    printf("Choose Crust:\n1) Regular\n2) Thin\n3) Stuffed\n");
+
+    scanf("%d", &choice);  
+
+    switch (choice) {
+        case 1:
+            printf("You chose Regular\nTotal: %f\n", total);
+            break;
+        case 2:
+            total += 1;
+            printf("You chose Thin\nTotal: %f\n", total);
+            break;
+        case 3:
+            total += 2;
+            printf("You chose Stuffed\nTotal: %f\n", total);
+            break;
+        default:
+            printf("Invalid choice\n");
+            break;
+}
+}
+
+
+
+
